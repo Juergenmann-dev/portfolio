@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="de" data-licht="an">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jürgen Mann, App-Entwickler</title>
+<meta name="description" content="Moin, ich bin Jürgen Mann. App-Entwickler für iOS und Android aus dem Erzgebirge. Ein altes Haus, und in jedem Zimmer steckt ein Projekt.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Moin, ich bin Jürgen Mann.">
+<meta property="og:description" content="Apps für iOS und Android, Gestaltung und 3D. Ein altes Haus, und in jedem Zimmer steckt ein Projekt zum Ausprobieren.">
+<meta property="og:url" content="https://portfolio.mann-erz.de/">
+<link rel="canonical" href="https://portfolio.mann-erz.de/">
+<meta property="og:image" content="https://portfolio.mann-erz.de/bilder/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Ein aufgeschnittenes altes Haus bei Nacht, in allen Zimmern brennt Licht">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="stil.css?v=12">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="kopf">
+  <a class="marke" href="#start">Moin.</a>
+  <a class="ort" id="ort" href="#start" title="Zurück zum Haus" hidden></a>
+  <nav aria-label="Hauptmenü">
+    <a href="#projekte">Projekte</a>
+    <a href="#koennen">Können</a>
+    <a href="#weg">Werdegang</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<nav class="flur" id="flur" aria-label="Zimmer" hidden>
+  <a class="heim" href="#start"><span aria-hidden="true">←</span> Zurück ins Haus</a>
+  <a id="vorher" rel="prev" href="#start"></a>
+  <a id="nachher" rel="next" href="#start"></a>
+</nav>
+
+<main id="inhalt">
+
+<section class="start" id="start">
+  <svg class="haus" id="haus" viewBox="0 30 1830 1030" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Altes Schäfergut bei Nacht, der Giebel ist aufgeschnitten und man sieht in alle Zimmer">
+    <defs>
+      <image id="hausbild" href="bilder/haus-an.webp" width="1920" height="1080"/>
+      <clipPath id="form-schlaf"><path d="M1168 360L1331 182L1483 357Z"/></clipPath>
+      <clipPath id="form-rpg"><path d="M1032 520L1162 375L1368 373L1365 514Z"/></clipPath>
+      <clipPath id="form-planless"><path d="M1365 514L1368 373L1488 371L1604 509Z"/></clipPath>
+      <clipPath id="form-kaily"><path d="M1051 669L1052 535L1585 525L1580 654Z"/></clipPath>
+      <clipPath id="form-cafe"><path d="M1067 829L1068 686L1313 678L1310 819ZM786 716L790 606L985 590L1034 668L1030 796L786 800Z"/></clipPath>
+      <clipPath id="form-lea"><path d="M1323 819L1325 720L1327 716L1329 712L1332 709L1336 705L1341 701L1347 698L1354 695L1362 692L1370 689L1380 687L1390 685L1400 683L1411 681L1423 680L1434 679L1446 678L1457 678L1469 678L1480 679L1491 680L1501 681L1511 683L1520 685L1528 687L1536 689L1543 692L1548 695L1553 698L1557 702L1559 705L1561 709L1561 712L1558 810Z"/></clipPath>
+      <clipPath id="form-gewoelbe"><path d="M1080 1001L805 839L1033 816L1114 897L1153 883L1163 877L1174 870L1185 865L1198 859L1211 854L1225 850L1239 846L1254 843L1269 840L1285 838L1300 836L1316 835L1332 835L1347 835L1362 836L1377 838L1392 840L1406 843L1419 846L1432 850L1444 854L1455 859L1465 864L1474 870L1483 876L1490 882L1496 889L1501 896L1505 903L1508 911L1509 918L1509 926L1507 980Z"/></clipPath>
+    </defs>
+    <image href="bilder/haus-aus.webp" width="1920" height="1080"/>
+    <use class="ganzhell" href="#hausbild"/>
+    <a class="zimmer" href="#schlaf" data-name="schlafzimmer" tabindex="-1"><g clip-path="url(#form-schlaf)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1168 360L1331 182L1483 357Z"/></a>
+    <a class="zimmer" href="#rpg" data-name="spielecke" tabindex="-1"><g clip-path="url(#form-rpg)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1032 520L1162 375L1368 373L1365 514Z"/></a>
+    <a class="zimmer" href="#planless" data-name="zeichentisch" tabindex="-1"><g clip-path="url(#form-planless)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1365 514L1368 373L1488 371L1604 509Z"/></a>
+    <a class="zimmer" href="#kaily" data-name="kinderzimmer" tabindex="-1"><g clip-path="url(#form-kaily)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1051 669L1052 535L1585 525L1580 654Z"/></a>
+    <a class="zimmer" href="#cafe" data-name="cafe" tabindex="-1"><g clip-path="url(#form-cafe)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1067 829L1068 686L1313 678L1310 819ZM786 716L790 606L985 590L1034 668L1030 796L786 800Z"/></a>
+    <a class="zimmer" href="#lea" data-name="kueche" tabindex="-1"><g clip-path="url(#form-lea)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1323 819L1325 720L1327 716L1329 712L1332 709L1336 705L1341 701L1347 698L1354 695L1362 692L1370 689L1380 687L1390 685L1400 683L1411 681L1423 680L1434 679L1446 678L1457 678L1469 678L1480 679L1491 680L1501 681L1511 683L1520 685L1528 687L1536 689L1543 692L1548 695L1553 698L1557 702L1559 705L1561 709L1561 712L1558 810Z"/></a>
+    <a class="zimmer" href="#gewoelbe" data-name="keller" tabindex="-1"><g clip-path="url(#form-gewoelbe)"><use class="schein" href="#hausbild"/></g><path class="rand" d="M1080 1001L805 839L1033 816L1114 897L1153 883L1163 877L1174 870L1185 865L1198 859L1211 854L1225 850L1239 846L1254 843L1269 840L1285 838L1300 836L1316 835L1332 835L1347 835L1362 836L1377 838L1392 840L1406 843L1419 846L1432 850L1444 854L1455 859L1465 864L1474 870L1483 876L1490 882L1496 889L1501 896L1505 903L1508 911L1509 918L1509 926L1507 980Z"/></a>
+  </svg>
+  <div class="vorstellung">
+    <h1>Moin, ich bin Jürgen Mann.</h1>
+    <p class="gross">Gelernt habe ich App-Entwicklung für iOS und Android. Genauso spannend finde ich Gestaltung, 3D und neue Programmiersprachen. Aus dem Norden, zu Hause auf einem alten Schäfergut im Erzgebirge. Was ich baue, muss im Alltag funktionieren, meistens weil ich es selbst brauche.</p>
+    <p class="einladung" id="projekte">In jedem Zimmer steckt ein Projekt. Tipp eins an.</p>
+    <ul class="zimmerliste" aria-label="Zimmer und Projekte">
+      <li><a href="#schlaf" data-zu="schlafzimmer"><span>Schlafzimmer</span> Home Assistant</a></li>
+      <li><a href="#rpg" data-zu="spielecke"><span>Spielecke</span> Die Schatten von Ardenthal</a></li>
+      <li><a href="#planless" data-zu="zeichentisch"><span>Zeichentisch</span> Planless</a></li>
+      <li><a href="#kaily" data-zu="kinderzimmer"><span>Kinderzimmer</span> KAILY</a></li>
+      <li><a href="#cafe" data-zu="cafe"><span>Café</span> Café Sternenfall</a></li>
+      <li><a href="#lea" data-zu="kueche"><span>Küche</span> L.E.A.</a></li>
+      <li><a href="#gewoelbe" data-zu="keller"><span>Keller</span> Digitales Wissensgewölbe</a></li>
+    </ul>
+
+    <div class="schalterbrett">
+      <button class="schalter" id="schalter" type="button" role="switch" aria-checked="true" aria-label="Licht im ganzen Haus"><span></span></button>
+      <div>
+        <code id="zustand" aria-live="polite">haus.licht = .an</code>
+        <p>Code denkt in Zuständen, Menschen in Handlungen. Beides muss zusammenpassen.</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="band planless" id="planless">
+  <div class="kopfzeile">
+    <div><h2>Planless</h2><p class="rolle">Abschlussprojekt UI/UX-Design, Juli 2025</p></div>
+    <p>Was machen wir heute? Ein Tipp auf den grünen Knopf, und die App schlägt etwas vor, passend zum Wetter und zu dem, was man mag. Planless ist ein klickbarer Entwurf, keine fertige App.</p>
+  </div>
+  <div class="werden">
+    <div class="wandel" id="wandel">
+      <div class="schirm" id="schirm">
+        <img src="bilder/planless-skizze.jpg" width="600" height="1304" alt="Bleistiftskizze auf Punktpapier: drei Kästen, ein Fortschrittsbalken und ein großer Kreis mit der Aufschrift Planless" draggable="false" loading="lazy">
+        <img src="bilder/planless-geruest.jpg" width="600" height="1304" alt="Derselbe Bildschirm als graues Gerüst mit Kacheln, Kreis und zwei Vorschlägen" draggable="false" loading="lazy">
+        <img src="bilder/planless-fertig.jpg" width="600" height="1304" alt="Derselbe Bildschirm fertig gestaltet: dunkles Blauviolett mit großem grünem Planless-Knopf" draggable="false" loading="lazy">
+        <span class="naht" aria-hidden="true"></span>
+      </div>
+      <input type="range" id="reife" min="0" max="200" step="any" value="0" aria-label="Von der Skizze zum fertigen Bildschirm">
+      <p class="zieh">Wisch im Bild nach links</p>
+    </div>
+    <ol class="stufen">
+      <li><h3><button type="button" data-stufe="0">Bleistift</button></h3><p>Vier Personas, von der Mutter mit drei Kindern bis zum pensionierten Lehrer. Dazu ihre Wünsche als User Storys. Erst dann die ersten Skizzen auf Papier.</p></li>
+      <li><h3><button type="button" data-stufe="100">Gerüst</button></h3><p>In Figma nachgebaut und früh getestet. Dabei fiel auf: Die Tagesvorschläge gehören unter das Wetter. Also umgebaut.</p></li>
+      <li><h3><button type="button" data-stufe="200">Gestaltet</button></h3><p>Zehn Leute haben verglichen, welcher Startbildschirm besser ankommt. Danach habe ich Schriftfarbe, Statusleiste und Sättigung geändert. Drei Testpersonen haben den Prototyp mit Aufgaben durchgeklickt.</p></li>
+    </ol>
+  </div>
+  <p class="gelernt">So habe ich es gelernt. Meistens mache ich es andersrum: Ich habe die Idee im Kopf und baue drauflos. Ob sie taugt, zeigt sich dann im Alltag.</p>
+  <p class="technik">Figma, Crazy 8s, Wireframes, Styleguide, User Flow, Präferenztest mit Lyssna</p>
+</section>
+
+<section class="band rpg" id="rpg">
+  <div class="spalten">
+    <div class="text">
+      <h2>Die Schatten von Ardenthal</h2>
+      <p class="rolle">Abschlussprojekt Swift-Grundlagen, September 2025</p>
+      <p>Ein rundenbasiertes Rollenspiel, das komplett im Xcode-Terminal läuft. Ragnar, Merlin und Liora gegen Lord Umbra und seine Schergen.</p>
+      <ul>
+        <li><b>Klassen und Vererbung:</b> Krieger, Magier, Heiler und Endgegner stammen alle von einer Basisklasse ab.</li>
+        <li><b>Zustände:</b> Alle zwei Runden wechselt Tag zu Nacht, Helden können vergiftet oder verflucht sein.</li>
+        <li><b>Zu dritt stärker:</b> Wenn drei Helden ihre Ultimates zusammenlegen, gibt es die Trinitäts-Eklipse.</li>
+      </ul>
+      <p class="technik">Swift, rund 1.800 Zeilen in 21 Dateien</p>
+      <a class="knopf" href="https://github.com/Juergenmann-dev/abschluss_projekt">Code auf GitHub</a>
+    </div>
+    <div class="terminal">
+      <div class="leiste"><i></i><i></i><i></i><span>RPG</span></div>
+      <div class="leben"><span>Lord Umbra</span><div class="balken"><b id="bosshp"></b></div><span id="bosszahl">500 / 500</span></div>
+      <div class="ausgabe" id="ausgabe" tabindex="0" role="log" aria-label="Spielverlauf"></div>
+      <div class="bedienung"><button type="button" id="runde">Nächste Runde</button><small>Eine echte Partie, aufgezeichnet und gekürzt.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band kaily" id="kaily">
+  <div class="spalten breit-rechts">
+    <div class="text">
+      <h2>KAILY</h2>
+      <p class="rolle">Abschlussprojekt iOS, inzwischen auch für Android in der Beta</p>
+      <p>Ein Begleiter für Familien, die mit Epilepsie leben. Entstanden aus unserem eigenen Alltag: Bei einem Anfall zählt jede Sekunde, und niemand will dann in einer App suchen.</p>
+      <ul>
+        <li><b>Tagebuch:</b> Anfall mit einem Tipp starten und stoppen, Schweregrad als Farbe.</li>
+        <li><b>SOS:</b> Countdown zum Abbrechen, dann geht der Alarm an die Notfallkontakte.</li>
+        <li><b>Für jedes Alter:</b> Kinder bekommen gemalte Wimmelbilder mit Suchspiel, Pflegekräfte klare Kontraste.</li>
+      </ul>
+      <p class="technik">iOS: Swift, SwiftUI, Apple Watch, HealthKit, Firebase<br>Android: Kotlin, Wear OS, Firebase</p>
+      <p class="gelernt">Zuverlässigkeit schlägt Funktionsumfang. Eine Funktion, die im Ernstfall hakt, ist schlimmer als keine.</p>
+      <a class="knopf" href="https://juergenmann-dev.github.io/Kaily-Beta/">Zur Beta-Seite</a>
+    </div>
+    <div class="handys">
+      <figure>
+        <div class="kapp" id="app" data-seite="tagebuch" data-sos="bereit" role="group" aria-label="KAILY zum Ausprobieren">
+          <div class="seite" data-fuer="tagebuch">
+            <h3>Tagebuch</h3>
+            <p class="heute">Heute</p>
+            <ol id="eintraege"><li class="leer">Noch kein Eintrag</li></ol>
+            <p class="laufzeit" id="laufzeit" hidden><b>0</b> Sek.</p>
+            <button type="button" class="gross" id="anfall">Anfall starten</button>
+          </div>
+          <div class="seite sos" data-fuer="sos">
+            <p class="hinterlegt">1 Notfallkontakt hinterlegt</p>
+            <div class="bereit">
+              <h3>Notfallalarm</h3>
+              <button type="button" class="rund" id="sos-druecken"><b>SOS</b>DRÜCKEN</button>
+            </div>
+            <div class="countdown">
+              <h3>SOS wird ausgelöst in...</h3>
+              <div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="rest" id="rest" cx="60" cy="60" r="52" pathLength="5" stroke-dasharray="5 5"/></svg><b id="sekunden">5</b></div>
+              <button type="button" class="abbruch" id="sos-abbrechen">ABBRECHEN</button>
+            </div>
+            <div class="alarm">
+              <p class="rund"><b>ALARM</b></p>
+              <ul><li>Standort ermittelt</li><li>1 Kontakt benachrichtigt</li><li>TEST-MODUS: Keine echten Notrufe</li></ul>
+              <button type="button" class="stopp" id="sos-stopp">ALARM STOPPEN</button>
+            </div>
+          </div>
+          <div class="reiter">
+            <button type="button" data-reiter="tagebuch" aria-pressed="true">Tagebuch</button>
+            <button type="button" data-reiter="sos" aria-pressed="false">SOS</button>
+          </div>
+        </div>
+        <figcaption>Zum Ausprobieren, der App nachgebaut</figcaption>
+        <p class="meldung" id="kailytext" aria-live="polite">Probier es aus: Tippe auf „Anfall starten“ oder wechsle zu SOS.</p>
+      </figure>
+      <figure><img src="bilder/kaily-wimmelbild.jpg" width="582" height="1300" alt="Gemaltes Bauernhof-Wimmelbild mit Kuh, Schaf, Schwein und vielen versteckten Dingen" loading="lazy"><figcaption>Kinderthema Bauernhof</figcaption></figure>
+    </div>
+  </div>
+  <p class="fussnote">Alles hier ist eine Vorführung: Es wird nichts gespeichert und niemand benachrichtigt. Im echten Notfall immer 112 wählen. KAILY ersetzt keine ärztliche Beratung.</p>
+</section>
+
+<section class="band cafe" id="cafe">
+  <div class="spalten">
+    <div class="handy">
+      <div class="app">
+        <h3>Café Sternenfall</h3>
+        <p id="stempeltext" class="stempeltext" aria-live="polite"></p>
+        <div class="karte" id="karte"></div>
+        <div class="menue" id="menue"></div>
+        <div class="korb"><span id="summe"></span><button type="button" id="leeren">Leeren</button></div>
+        <button type="button" class="einloesen" id="einloesen" aria-pressed="false">🎁 Ersten Artikel gratis einlösen</button>
+        <button type="button" class="bestellen" id="bestellen">Bestellen</button>
+      </div>
+    </div>
+    <div class="text">
+      <h2>Café Sternenfall</h2>
+      <p class="rolle">Abschlussprojekt Android, April 2026</p>
+      <p>Am Tisch den QR-Code scannen, aussuchen, bestellen. Und weil man gern wiederkommt, gibt es eine Stempelkarte: je volle 5 € ein Stempel, beim zehnten geht etwas aufs Haus.</p>
+      <p><b>Probier es aus.</b> Die kleine App hier rechnet nach denselben Regeln wie das Original.</p>
+      <ul>
+        <li><b>40 Getränke und Desserts,</b> jedes mit einer Empfehlung, was dazu passt.</li>
+        <li><b>Favoriten bleiben,</b> auch wenn die App geschlossen wird.</li>
+        <li><b>Testmodus:</b> Ein Schalter simuliert einen Netzwerkfehler. So sieht man, dass die App damit umgehen kann.</li>
+        <li><b>14 automatische Tests</b> für den Warenkorb.</li>
+      </ul>
+      <p class="technik">Kotlin, Jetpack Compose, MVVM mit Repository, Room, Retrofit, CameraX, ML Kit</p>
+    </div>
+  </div>
+</section>
+
+<section class="band lea" id="lea">
+  <div class="kopfzeile">
+    <h2>L.E.A., unser Lokaler Eltern-Assistent</h2>
+    <p>Morgens am Tisch, fünf Kinder, drei müssen zur Schule, zwei in die Kita. Wer hat welchen Termin? Ich wollte keine weitere App, sondern Hilfe. Jetzt hängt sie in der Küche.</p>
+  </div>
+  <div class="spalten breit-links">
+    <div class="board" id="board" data-bild="gut">
+      <img src="bilder/lea-gut.webp" data-b="gut" width="1800" height="1620" alt="L.E.A.-Board um 6:10 Uhr mit Uhr, Wetter, Kalender, Müllabfuhr, Notizen, Aufgaben, Essen, Einkauf und SOS-Leiste, alles Beispieldaten" loading="lazy">
+      <img src="bilder/lea-butter.webp" data-b="butter" width="1800" height="1620" alt="" loading="lazy">
+      <img src="bilder/lea-muell.webp" data-b="muell" width="1800" height="1620" alt="" loading="lazy">
+      <img src="bilder/lea-fertig.webp" data-b="fertig" width="1800" height="1620" alt="" loading="lazy">
+      <span class="kreis klein" data-kreis="gut" aria-hidden="true"></span>
+    </div>
+    <div class="text">
+      <h3>Ein Kreis, der zeigt, was los ist</h3>
+      <div class="lage"><span class="kreis" data-kreis="gut" aria-hidden="true"></span><p aria-live="polite"><b id="leazustand">Alles gut</b><span id="leatext">Es ist 6:10 Uhr, und keiner muss etwas tun.</span></p></div>
+      <div class="tasten leatasten">
+        <button type="button" id="lea-sprechen">„LEA, wir brauchen Butter“</button>
+        <button type="button" id="lea-muell">Morgen kommt die Papiertonne</button>
+        <button type="button" id="lea-notruf">Notruf aus dem Kinderzimmer</button>
+        <button type="button" id="lea-ok" hidden></button>
+      </div>
+      <p>Kalender, Stundenpläne, Müllabfuhr, Licht und Sprache. Alles läuft auf einem kleinen Rechner im eigenen Haus, ohne Cloud-Konto und ohne Abo.</p>
+      <p class="technik">React, Vite, Python, Raspberry Pi, Home Assistant, Matter</p>
+      <p class="gelernt">Ein System, das jeden Morgen um 6 Uhr funktionieren muss, verzeiht keine Abkürzungen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band schlaf" id="schlaf">
+  <div class="kopfzeile">
+    <div><h2>Licht, das mitdenkt</h2><p class="rolle">Home Assistant, bei uns zu Hause im Einsatz</p></div>
+    <p>Im Schlafzimmer hat es angefangen, weil dort nach dem Sanieren alles neu war. Nachts leuchtet ein Lichtschlauch schwach blau, damit niemand im Dunkeln stolpert. Aber wann soll er morgens ausgehen?</p>
+  </div>
+  <div class="spalten breit-links">
+    <div class="kammer" id="kammer" data-szene="nacht">
+      <img class="morgen" src="bilder/schlaf-morgen-ohne.webp" width="1600" height="900" alt="Schlafzimmer unterm Dach: Balkenbett, Hund, Bedienfeld an der Wand und zwei Handys am Ladekabel auf dem Nachttisch" loading="lazy">
+      <img class="nacht" src="bilder/schlaf-nacht-ohne.webp" width="1600" height="900" alt="" loading="lazy">
+      <img class="nacht h1" src="bilder/schlaf-nacht-mit.webp" width="1600" height="900" alt="" loading="lazy">
+      <img class="nacht h2" src="bilder/schlaf-nacht-mit.webp" width="1600" height="900" alt="" loading="lazy">
+      <img class="abend" src="bilder/schlaf-abend-ohne.webp" width="1600" height="900" alt="" loading="lazy">
+      <img class="abend h1" src="bilder/schlaf-abend-mit.webp" width="1600" height="900" alt="" loading="lazy">
+      <img class="abend h2" src="bilder/schlaf-abend-mit.webp" width="1600" height="900" alt="" loading="lazy">
+      <button type="button" class="stelle s1" data-drueckt="handy1" tabindex="-1" aria-hidden="true" title="Handy abstecken"></button>
+      <button type="button" class="stelle s2" data-drueckt="handy2" tabindex="-1" aria-hidden="true" title="Handy abstecken"></button>
+      <button type="button" class="stelle s3" data-drueckt="nachtmodus" tabindex="-1" aria-hidden="true" title="Nachtmodus"></button>
+      <button type="button" class="stelle s4" data-drueckt="licht-an" tabindex="-1" aria-hidden="true" title="Licht an"></button>
+    </div>
+    <div class="text">
+      <h3>Nimm die Handys vom Kabel</h3>
+      <p>Direkt im Bild auf dem Nachttisch oder hier:</p>
+      <div class="tasten">
+        <button type="button" id="licht-an">Licht an</button>
+        <button type="button" id="nachtmodus">Nachtmodus</button>
+        <button type="button" class="telefon" id="handy1" aria-pressed="true">Handy 1 <small>lädt</small></button>
+        <button type="button" class="telefon" id="handy2" aria-pressed="true">Handy 2 <small>lädt</small></button>
+      </div>
+      <p class="meldung" id="kammertext" aria-live="polite">Nachtmodus: Nur der Schlauch leuchtet, blau mit 10 Prozent.</p>
+      <p>Die Antwort lag auf dem Nachttisch. Wer aufsteht, zieht sein Handy vom Kabel. Erst wenn beide Handys abgesteckt sind, geht das Licht aus. Wer noch schläft, merkt nichts.</p>
+      <p class="technik">Home Assistant, Matter, Zigbee, Philips Hue, eigene Automationen</p>
+      <p class="gelernt">Die beste Bedienung ist die, an die keiner denken muss.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gewoelbe" id="gewoelbe">
+  <div class="buehne" id="buehne" data-band="swift">
+    <img src="bilder/gewoelbe-leer.webp" width="1800" height="1000" alt="Startbild des Wissensgewölbes: ein Steingewölbe mit Mondfenster, Kerzen, Rabe und einem Lederbuch auf dem Pult" loading="lazy">
+    <img class="swift" src="bilder/gewoelbe-swift.webp" width="1800" height="1000" alt="" loading="lazy">
+    <img class="kotlin" src="bilder/gewoelbe-kotlin.webp" width="1800" height="1000" alt="" loading="lazy">
+    <canvas id="goldstaub" aria-hidden="true"></canvas>
+    <button type="button" class="stelle b1" data-band-knopf="swift" tabindex="-1" aria-hidden="true" title="Swift-Band"></button>
+    <button type="button" class="stelle b2" data-band-knopf="kotlin" tabindex="-1" aria-hidden="true" title="Kotlin-Band"></button>
+    <button type="button" class="stelle b3" id="entdecken" tabindex="-1" aria-hidden="true" title="Buch wechseln"></button>
+  </div>
+  <div class="text">
+    <div>
+      <h2>Digitales Wissensgewölbe</h2>
+      <div class="baende" role="group" aria-label="Band auf dem Pult">
+        <button type="button" data-band-knopf="swift" aria-pressed="true">Swift-Band</button>
+        <button type="button" data-band-knopf="kotlin" aria-pressed="false">Kotlin-Band</button>
+      </div>
+    </div>
+    <p>Ich lerne am besten mit Bildern aus dem Alltag. Also habe ich mir mein eigenes Nachschlagewerk gebaut: erst das Bild, dann das Fachwort, dann ein Beispiel. Allein der Swift-Band hat 20 Teile und über 1.800 Begriffe.</p>
+    <p class="rechts-spalte">Gebaut ist es wie Software. Skripte schicken jedes Codebeispiel durch den echten Compiler, damit Fehler auffallen, bevor ich sie lerne. Und alle Bände teilen sich eine Vorlage: Eine neue Sprache braucht nur noch Inhalt.</p>
+    <p class="technik">HTML, CSS, JavaScript, Python, Blender. Privates Projekt, zeige ich gern im Gespräch.</p>
+  </div>
+</section>
+
+<section class="band koennen" id="koennen">
+  <h2>Womit ich arbeite</h2>
+  <p class="ganzes">Die App ist nur ein kleiner Teil. Dazu gehören das Aussehen, das Frontend, das Backend und vor allem: wie greift was ineinander? In meinen Projekten kümmere ich mich um das Ganze.</p>
+  <p class="legende"><span class="voll">Steckt in meinen Projekten</span><span class="leer">Im Kurs gelernt</span></p>
+  <div class="karten">
+    <article style="--k:#c2307a"><h3>Design</h3><p class="wo">Steckt in Planless und KAILY</p><p class="geloest">In KAILY startet ein einziger Tipp die Erfassung eines Anfalls. Im Ernstfall sucht niemand.</p><ul><li>Barrierefreiheit</li><li>Personas</li><li>Nutzerinterviews</li><li>User Flows</li><li>Wireframes</li><li>Figma</li><li>Nutzertests</li><li class="kurs">Material Design</li><li class="kurs">Apple HIG</li></ul></article>
+    <article style="--k:#b4532a"><h3>iOS</h3><p class="wo">Steckt in KAILY und im Rollenspiel</p><p class="geloest">Ein SOS, das den Standort mitschickt und sich per Countdown noch abbrechen lässt.</p><ul><li>Swift</li><li>SwiftUI</li><li>async/await</li><li>watchOS</li><li>HealthKit</li><li>MapKit</li><li>Charts</li><li>Firebase</li><li class="kurs">SwiftData</li><li class="kurs">MVVM</li><li class="kurs">Dependency Injection</li><li class="kurs">Firestore</li><li class="kurs">Swift Testing</li><li class="kurs">WidgetKit</li></ul></article>
+    <article style="--k:#7a3fb5"><h3>Android</h3><p class="wo">Steckt in Café Sternenfall und KAILY</p><p class="geloest">Eine Bestellung, die einen Netzfehler übersteht: Der Warenkorb bleibt voll, man tippt einfach noch mal.</p><ul><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>Coroutines und Flow</li><li>Room</li><li>Retrofit</li><li>CameraX</li><li>Unit-Tests</li><li>Wear OS</li><li>Firebase</li><li class="kurs">DataStore</li><li class="kurs">Koin</li><li class="kurs">WorkManager</li><li class="kurs">SQL</li></ul></article>
+    <article style="--k:#2b62b8"><h3>3D und Grafik</h3><p class="wo">Kein Kursthema. Steckt im Haus ganz oben und im Wissensgewölbe</p><p class="geloest">Dieses Haus wurde so lange gedreht, gekippt und umgeräumt, bis man in jedes Zimmer hineinschauen konnte.</p><ul><li>Blender</li><li>Szenen per Python-Skript</li><li>Licht und Kamera</li><li>Interaktive Bilder im Browser</li></ul></article>
+    <article style="--k:#1d7a52"><h3>Web und Zuhause</h3><p class="wo">Kein Kursthema. Aus L.E.A. und dem Wissensgewölbe entstanden</p><p class="geloest">Ein Familienboard, das ohne Cloud-Konto im eigenen Haus läuft.</p><ul><li>React</li><li>Python</li><li>JavaScript</li><li>HTML und CSS</li><li>Home Assistant</li><li>Matter</li><li>Raspberry Pi</li><li>Git</li></ul></article>
+  </div>
+  <p class="ki"><b>Nebenbei mitgenommen:</b> ein Grundverständnis für Java, TypeScript und Shell. Wer ein paar Sprachen kennt, findet sich in der nächsten schneller zurecht.</p>
+  <p class="ki"><b>Und KI?</b> Nutze ich jeden Tag, als Werkzeug. Was gebaut wird und wie es zusammenhängt, entscheide ich. Was ich nicht verstehe, lasse ich mir erklären, bis ich es verstanden habe.</p>
+</section>
+
+<section class="band weg" id="weg">
+  <div class="kopfzeile"><h2>Mein Weg verlief nicht geradeaus</h2><p>Jede Station hilft mir heute.</p></div>
+  <ol class="stationen">
+    <li><b>2016 bis 2020</b><h3>Schmelzbetrieb</h3><p>Schmelzer, später Vorarbeiter. Am Chargierprogramm mitgewirkt: welche Legierung als Nächstes in welchen Ofen kommt. Danach wurde nach Programm gefahren.</p></li>
+    <li><b>2021 bis 2022</b><h3>Lager und Logistik</h3><p>Den Anstoß für ein Lagerverwaltungssystem mit Scannern gegeben und beim Aufbau geholfen.</p></li>
+    <li><b>2023 bis 2025</b><h3>Glasreinigung</h3><p>Mit viel Herz. Und jeden Tag direkt beim Kunden.</p></li>
+    <li><b>2025 bis 2026</b><h3>App-Entwicklung</h3><p>Ein Jahr Qualifizierung am Syntax Institut: erst Design, dann Programmieren, iOS und Android. Daraus stammen Planless, das Rollenspiel, KAILY und Café Sternenfall.</p></li>
+  </ol>
+  <p><a class="knopf" href="https://juergenmann-dev.github.io/">Lebenslauf zum Durchklicken</a></p>
+</section>
+
+<section class="band kontakt" id="kontakt">
+  <h2>Schreib mir. Ein Moin reicht.</h2>
+  <a class="mail" href="mailto:juergen@mann-erz.de">juergen@mann-erz.de</a>
+  <p><a href="https://github.com/Juergenmann-dev">GitHub</a> <a href="https://www.linkedin.com/in/juergen-mann-j19830720/">LinkedIn</a></p>
+</section>
+</main>
+
+<footer><p>Jürgen Mann, Erzgebirge. Diese Seite lädt nichts von fremden Servern, keine Cookies, kein Tracking.</p></footer>
+
+<script src="partie.js?v=6"></script>
+<script src="skript.js?v=13"></script>
+</body>
+</html>
